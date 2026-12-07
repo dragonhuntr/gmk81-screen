@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.egg-info/
+dist/
+build/
+
+# Vendor firmware archives, extracted proprietary binaries, and large RE dumps
+firmware_re/*.zip
+firmware_re/*.exe
+firmware_re/*.bin
+firmware_re/*.asm
+firmware_re/*.txt
+firmware_re/*.slaspec
+firmware_re/*.JSON
